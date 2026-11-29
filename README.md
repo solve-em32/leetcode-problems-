@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/solve-em32/leetcode-problems-/tree/master/0012-integer-to-roman) |
+| [0022-generate-parentheses](https://github.com/solve-em32/leetcode-problems-/tree/master/0022-generate-parentheses) |
 | [0067-add-binary](https://github.com/solve-em32/leetcode-problems-/tree/master/0067-add-binary) |
 ## Bit Manipulation
 |  |
@@ -36,4 +37,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/solve-em32/leetcode-problems-/tree/master/0067-add-binary) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/solve-em32/leetcode-problems-/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/solve-em32/leetcode-problems-/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/solve-em32/leetcode-problems-/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
