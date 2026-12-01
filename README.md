@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/solve-em32/leetcode-problems-/tree/master/0011-container-with-most-water) |
+| [0035-search-insert-position](https://github.com/solve-em32/leetcode-problems-/tree/master/0035-search-insert-position) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/solve-em32/leetcode-problems-/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/solve-em32/leetcode-problems-/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
