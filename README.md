@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/solve-em32/leetcode-problems-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/solve-em32/leetcode-problems-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/solve-em32/leetcode-problems-/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/solve-em32/leetcode-problems-/tree/master/0035-search-insert-position) |
@@ -61,9 +62,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/solve-em32/leetcode-problems-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/solve-em32/leetcode-problems-/tree/master/0035-search-insert-position) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/solve-em32/leetcode-problems-/tree/master/0015-3sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/solve-em32/leetcode-problems-/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
